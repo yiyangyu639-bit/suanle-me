@@ -11,7 +11,7 @@ export function Highlights() {
   return (
     <section className="px-4 py-16 sm:px-6 sm:py-24 lg:px-8">
       <div className="mx-auto w-full max-w-7xl">
-        <SectionHeading eyebrow="原则" title="不收费。不卖课。不开会员。不开广告。" />
+        <SectionHeading eyebrow="原则" title="体验期间免费。不卖课。不强制订阅。不开广告。" />
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {highlightCards.map((item, index) => {
             const Icon = icons[index];

@@ -8,12 +8,12 @@ import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "关于",
-  description: "了解免费开源东方命理工具箱算了么。",
+  description: "了解开源东方命理工具箱余奕扬大师的算命笔记。",
 };
 
 const values = [
-  { title: "不收费", body: "核心体验免费开放，不做付费墙。", icon: Sparkles },
-  { title: "不开会员", body: "不制造等级体系，也不诱导续费。", icon: HeartHandshake },
+  { title: "体验期间免费", body: "体验期间核心功能免费开放，无需登录。", icon: Sparkles },
+  { title: "不强制订阅", body: "不诱导续费，定价保持透明。", icon: HeartHandshake },
   { title: "不开广告", body: "界面保持干净，把注意力还给工具本身。", icon: Lock },
 ];
 
@@ -22,8 +22,8 @@ export default function AboutPage() {
     <main className="px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
       <div className="mx-auto w-full max-w-7xl">
         <SectionHeading
-          eyebrow="关于算了么"
-          title="免费、开源、克制的东方命理工具集合"
+          eyebrow="关于余奕扬大师的算命笔记"
+          title="开源、克制的东方命理工具集合"
           description="旨在以现代设计重新呈现传统文化，让复杂工具变得安静、清晰、可使用。"
         />
 
@@ -40,12 +40,12 @@ export default function AboutPage() {
           </GlassCard>
           <GlassCard interactive={false} className="p-7 sm:p-10">
             <div className="space-y-5 text-base leading-8 text-muted-foreground">
-              <p>「算了么」是一个免费的东方命理工具集合。</p>
+              <p>「余奕扬大师的算命笔记」是一个开源、现代化的东方命理工具集合。</p>
               <p>
                 它不做论坛，不做博客，也不把传统文化包装成高压销售。我们希望它更像 Apple、Notion
                 和小宇宙式的现代应用：打开即用，视觉克制，信息清楚。
               </p>
-              <p>不收费。不卖课。不开会员。不开广告。所有输入默认留在本地。</p>
+              <p>体验期间免费。不卖课。不强制订阅。不开广告。所有输入默认留在本地。</p>
             </div>
             <Button asChild className="mt-8">
               <Link href={siteConfig.github} target="_blank" rel="noreferrer">

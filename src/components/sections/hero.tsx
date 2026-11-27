@@ -26,14 +26,14 @@ export function Hero() {
         <div className="max-w-3xl">
           <Badge className="mb-6 border-primary/30 bg-primary/10 text-primary">
             <ShieldCheck className="mr-2 size-3.5" />
-            全部本地计算 · 无需登录 · 永久免费
+            全部本地计算 · 无需登录 · 体验期间免费
           </Badge>
           <h1 className="text-balance font-serif text-6xl font-semibold leading-[0.95] text-foreground sm:text-7xl lg:text-8xl">
-            算了么
+            余奕扬大师的算命笔记
           </h1>
           <p className="mt-6 text-xl text-primary sm:text-2xl">万事皆有迹可循。</p>
           <p className="mt-5 max-w-2xl text-pretty text-base leading-8 text-muted-foreground sm:text-lg">
-            一个免费、开源、现代化的东方命理工具箱。全部本地计算，无需登录，永久免费。
+            一个开源、现代化的东方命理工具箱。全部本地计算，无需登录，体验期间免费。
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <Button asChild size="default" className="group h-12 px-6">

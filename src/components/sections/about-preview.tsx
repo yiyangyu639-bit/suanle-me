@@ -11,7 +11,7 @@ export function AboutPreview() {
         <SectionHeading
           eyebrow="关于"
           title="以现代设计重新呈现传统文化"
-          description="「算了么」是一个免费的东方命理工具集合。不收费，不卖课，不开会员，不开广告。"
+          description="「余奕扬大师的算命笔记」是一个开源、现代化的东方命理工具集合。体验期间免费，不卖课，不强制订阅，不开广告。"
         />
         <GlassCard interactive={false} className="mx-auto max-w-4xl p-7 sm:p-10">
           <div className="grid gap-8 md:grid-cols-[0.85fr_1.15fr] md:items-center">

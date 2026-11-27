@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   applicationName: siteConfig.name,
   authors: [{ name: siteConfig.author }],
-  keywords: ["算了么", "东方命理", "八字排盘", "紫微斗数", "梅花易数", "奇门遁甲", "六爻", "黄历", "塔罗"],
+  keywords: ["余奕扬大师的算命笔记", "东方命理", "八字排盘", "紫微斗数", "梅花易数", "奇门遁甲", "六爻", "黄历", "塔罗"],
   manifest: "/manifest.webmanifest",
   icons: {
     icon: "/favicon.svg",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
         url: "/og.svg",
         width: 1200,
         height: 630,
-        alt: "算了么 - 免费开源东方命理工具箱",
+        alt: "余奕扬大师的算命笔记 - 开源东方命理工具箱",
       },
     ],
     locale: "zh_CN",

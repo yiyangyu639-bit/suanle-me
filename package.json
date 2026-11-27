@@ -1,18 +1,18 @@
 {
   "name": "suanle-me",
   "version": "0.1.0",
-  "description": "算了么 - 免费开源东方命理工具箱",
+  "description": "余奕扬大师的算命笔记 - 开源东方命理工具箱",
   "license": "MIT",
   "private": false,
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ssqz2zqp2m-del/suanle-me.git"
+    "url": "https://github.com/yiyangyu639-bit/suanle-me.git"
   },
   "bugs": {
-    "url": "https://github.com/ssqz2zqp2m-del/suanle-me/issues"
+    "url": "https://github.com/yiyangyu639-bit/suanle-me/issues"
   },
-  "homepage": "https://github.com/ssqz2zqp2m-del/suanle-me#readme",
+  "homepage": "https://github.com/yiyangyu639-bit/suanle-me#readme",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

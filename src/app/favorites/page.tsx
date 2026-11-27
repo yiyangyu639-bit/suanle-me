@@ -4,7 +4,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 
 export const metadata: Metadata = {
   title: "收藏",
-  description: "查看你在算了么收藏的本地命理工具。",
+  description: "查看你在余奕扬大师的算命笔记收藏的本地命理工具。",
 };
 
 export default function FavoritesPage() {

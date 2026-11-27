@@ -8,8 +8,8 @@
   </defs>
   <rect width="1200" height="630" fill="url(#bg)"/>
   <circle cx="960" cy="110" r="210" stroke="#C9A86A" stroke-opacity="0.16" stroke-width="2"/>
-  <text x="96" y="252" fill="#F5F1E8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="112" font-weight="700">算了么</text>
+  <text x="96" y="252" fill="#F5F1E8" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="112" font-weight="700">余奕扬大师的算命笔记</text>
   <text x="104" y="328" fill="#C9A86A" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="34">万事皆有迹可循。</text>
-  <text x="104" y="406" fill="#F5F1E8" fill-opacity="0.76" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30">免费 · 开源 · 本地计算 · 东方命理工具箱</text>
+  <text x="104" y="406" fill="#F5F1E8" fill-opacity="0.76" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30">开源 · 本地计算 · 东方命理工具箱</text>
   <text x="932" y="146" fill="#C9A86A" fill-opacity="0.52" font-family="serif" font-size="120">☯</text>
 </svg>

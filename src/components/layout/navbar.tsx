@@ -17,9 +17,9 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-50 border-b border-border/70 bg-background/55 backdrop-blur-2xl">
       <nav className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="flex items-center gap-2 text-base font-semibold text-foreground" aria-label="算了么首页">
+        <Link href="/" className="flex items-center gap-2 text-base font-semibold text-foreground" aria-label="余奕扬大师的算命笔记首页">
           <span className="grid size-9 place-items-center rounded-full border border-primary/25 bg-primary/10 text-primary">☯</span>
-          <span>算了么</span>
+          <span>余奕扬大师的算命笔记</span>
         </Link>
 
         <div className="hidden items-center gap-1 md:flex">

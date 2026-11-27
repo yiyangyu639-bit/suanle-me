@@ -18,10 +18,10 @@ export function Footer() {
           <div>
             <div className="flex items-center gap-2 text-base font-semibold">
               <span className="text-primary">☯</span>
-              <span>算了么</span>
+              <span>余奕扬大师的算命笔记</span>
             </div>
             <p className="mt-2 max-w-xl text-sm leading-6 text-muted-foreground">
-              免费、开源、现代化的东方命理工具箱。所有工具仅作传统文化体验与自我观察参考。
+              开源、现代化的东方命理工具箱。所有工具仅作传统文化体验与自我观察参考。
             </p>
           </div>
           <Link
@@ -35,7 +35,7 @@ export function Footer() {
           </Link>
         </div>
         <div className="flex flex-col justify-between gap-4 border-t border-border/70 pt-6 text-xs text-muted-foreground md:flex-row md:items-center">
-          <p>Copyright © {new Date().getFullYear()} suanle.me. Released under the MIT License.</p>
+          <p>Copyright © {new Date().getFullYear()} yuyiyang. Released under the MIT License.</p>
           <div className="flex flex-wrap gap-x-5 gap-y-2">
             {footerLinks.map((link) => (
               <Link

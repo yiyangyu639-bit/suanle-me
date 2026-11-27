@@ -120,8 +120,8 @@ export const quotes: Quote[] = [
 
 export const highlightCards = [
   {
-    title: "完全免费",
-    body: "核心功能无需付费、无需登录，打开即可使用。",
+    title: "体验期间免费",
+    body: "体验期间核心功能无需付费、无需登录，打开即可使用。",
     stat: "0",
     unit: "元",
   },
@@ -139,7 +139,7 @@ export const highlightCards = [
   },
   {
     title: "保护隐私",
-    body: "不卖课、不开会员、不开广告，也不上传你的输入。",
+    body: "不卖课、不强制订阅、不开广告，也不上传你的输入。",
     stat: "0",
     unit: "追踪",
   },

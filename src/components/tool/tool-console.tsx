@@ -125,31 +125,6 @@ export function ToolConsole({ tool }: { tool: FortuneTool }) {
               className="resize-none rounded-2xl border border-border bg-background/40 px-4 py-3 text-foreground outline-none transition focus:border-primary"
             />
           </label>
-
-          <div className="grid gap-4 sm:grid-cols-2">
-            <label className="grid gap-2 text-sm text-muted-foreground">
-              起数一
-              <input
-                type="number"
-                min={1}
-                max={99}
-                value={input.numberA}
-                onChange={(event) => updateInput("numberA", Number(event.target.value))}
-                className="h-12 rounded-2xl border border-border bg-background/40 px-4 text-foreground outline-none transition focus:border-primary"
-              />
-            </label>
-            <label className="grid gap-2 text-sm text-muted-foreground">
-              起数二
-              <input
-                type="number"
-                min={1}
-                max={99}
-                value={input.numberB}
-                onChange={(event) => updateInput("numberB", Number(event.target.value))}
-                className="h-12 rounded-2xl border border-border bg-background/40 px-4 text-foreground outline-none transition focus:border-primary"
-              />
-            </label>
-          </div>
         </div>
 
         <div className="mt-6 flex flex-col gap-3 sm:flex-row">

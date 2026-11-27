@@ -4,7 +4,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 
 export const metadata: Metadata = {
   title: "工具",
-  description: "算了么工具箱，包含紫微斗数、八字排盘、梅花易数、奇门遁甲、六爻、塔罗牌、周公解梦、黄历等工具。",
+  description: "余奕扬大师的算命笔记工具箱，包含紫微斗数、八字排盘、梅花易数、奇门遁甲、六爻、塔罗牌、周公解梦、黄历等工具。",
 };
 
 export default function ToolsPage() {

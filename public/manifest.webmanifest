@@ -1,7 +1,7 @@
 {
-  "name": "算了么",
-  "short_name": "算了么",
-  "description": "免费开源东方命理工具箱",
+  "name": "余奕扬大师的算命笔记",
+  "short_name": "余奕扬大师的算命笔记",
+  "description": "开源东方命理工具箱",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

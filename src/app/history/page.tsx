@@ -4,7 +4,7 @@ import { SectionHeading } from "@/components/ui/section-heading";
 
 export const metadata: Metadata = {
   title: "历史",
-  description: "查看算了么在本地保存的最近解读历史。",
+  description: "查看余奕扬大师的算命笔记在本地保存的最近解读历史。",
 };
 
 export default function HistoryPage() {
